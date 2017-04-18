@@ -2,29 +2,9 @@
 
 ## Organisation of the source tree
 
-The first level contains README, LICENSE, and top-level files used to build the project.
-The top-level is refined into the following sub-directories:
-
-* src: source code
-* tst: code related to testing
-* examples: examples of MaDL models
-* doc: documentation
+The source tree is organised following the structure suggested by the tool `stack`. 
 
 
-### The 'src' directory
-
-The source code is structured in the following sub-directories:
-
-* lib: containing all general code used as libraries
-* tools: MaDL tools built using the libraries in lib
-
-The 'lib' sub-directory has the following structure:
-
-* Madl: directory with datastructures
-* Utils: utilities, for instance, for working with text, maps, etc.
-* Parser: directory with general code for the MaDL Parse
-
-### The 'tst' directory
 
 ## The MaDL Parser
 
