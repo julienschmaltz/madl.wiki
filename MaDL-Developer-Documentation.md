@@ -28,7 +28,33 @@ The 'lib' sub-directory has the following structure:
 
 ## The MaDL Parser
 
+Executable: src/tools/Parser/parser-main.sh
+Depends on: 
+   - Parser.MadlParser
+   - Parser.IncludeStatement
+   - Parser.MadlTypeChecker
+   - Parser.ASTTranslator
+   - Utils.Executable
+   - Utils.Text
+   - Madl.Network
+
+Directory src/lib/Parser
+
+This directory contains:
+
+* the MaDL Parser (MadlParser.hs)
+* a type checker (MadlTypeChecker.hs)
+* translation of the AST to the internal data structure representing a network (ASTTranslator.hs)
+
 Files dependencies:
+- Parser.MadlParser
+   - Parser.MadlLexer
+      - Utils.Text
+   - Parser.MadlAST
+      - Utils.Text
+      - Madl.SourceInformation
+   - Madl.SourceInformation.hs 
+      - Utils.Text
 
 - Parser.MadlTypeChecker
    - Utils.Either
@@ -38,11 +64,19 @@ Files dependencies:
    - Madl.Ast
    - Madl.SourceInformation
 
-- Parser.MadlParser
-   - Parser.MadlLexer
-      - Utils.Text
+- Parser.ASTTranslator
+   - Utils.Map
+   - Utils.Text
+   - Utils.Tuple
+   - Madl.Network
+   - Madl.MsgTypes
+   - Madl.SourceInformation
    - Parser.MadlAST
-      - Utils.Text
-      - Madl.SourceInformation
-   - Madl.SourceInformation.hs 
-      - Utils.Text
+
+- Parser.IncludeStatement
+   - Utils.Map
+   - Utils.Text
+   - Utils.Tuple
+   - Madl.SourceInformation
+   - Parser.MadlAST
+   - Parser.MadlParser
