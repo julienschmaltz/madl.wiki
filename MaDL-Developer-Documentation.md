@@ -29,6 +29,7 @@ The 'lib' sub-directory has the following structure:
 ## The MaDL Parser
 
 Executable: src/tools/Parser/parser-main.sh
+
 Depends on: 
    - Parser.MadlParser
    - Parser.IncludeStatement
