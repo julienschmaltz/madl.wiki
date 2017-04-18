@@ -28,7 +28,21 @@ The 'lib' sub-directory has the following structure:
 
 ## The MaDL Parser
 
-File dependency:
+Files dependencies:
 
-- SourceInformation.hs 
-    - Utils.text
+- Parser.MadlTypeChecker
+   - Utils.Either
+   - Utils.Map
+   - Utils.Text
+   - Utils.tuple
+   - Madl.Ast
+   - Madl.SourceInformation
+
+- Parser.MadlParser
+   - Parser.MadlLexer
+      - Utils.Text
+   - Parser.MadlAST
+      - Utils.Text
+      - Madl.SourceInformation
+   - Madl.SourceInformation.hs 
+      - Utils.Text
