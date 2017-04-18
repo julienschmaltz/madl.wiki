@@ -10,3 +10,15 @@ The top-level is refined into the following sub-directories:
 * examples: examples of MaDL models
 * doc: documentation
 
+
+### The 'src' directory
+
+The source code is structured in the following sub-directories:
+
+* lib: containing all general code used as libraries
+* tools: MaDL tools built using the libraries in lib
+
+### The 'tst' directory
+
+## The MaDL Parser
+
