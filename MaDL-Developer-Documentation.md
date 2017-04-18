@@ -21,6 +21,7 @@ The source code is structured in the following sub-directories:
 The 'lib' sub-directory has the following structure:
 
 * Madl: directory with datastructures
+* Utils: utilities, for instance, for working with text, maps, etc.
 * Parser: directory with general code for the MaDL Parse
 
 ### The 'tst' directory
