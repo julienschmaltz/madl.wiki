@@ -18,7 +18,16 @@ The source code is structured in the following sub-directories:
 * lib: containing all general code used as libraries
 * tools: MaDL tools built using the libraries in lib
 
+The 'lib' sub-directory has the following structure:
+
+* Madl: directory with datastructures
+* Parser: directory with general code for the MaDL Parse
+
 ### The 'tst' directory
 
 ## The MaDL Parser
 
+File dependency:
+
+- SourceInformation.hs 
+    - Utils.text
