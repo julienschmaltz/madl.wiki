@@ -1,5 +1,19 @@
 # Developer documentation
 
+
+## Getting started
+
+To compile the code.
+
+Get the Haskell tool stack and then run:
+
+- stack setup
+- stack build
+- stack test
+
+See also our Circle CI configuration. 
+
+
 ## Organisation of the source tree
 
 The source tree is organised following the structure suggested by the tool `stack`. 
