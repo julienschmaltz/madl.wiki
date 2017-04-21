@@ -18,9 +18,16 @@ See also our Circle CI configuration.
 
 The source tree is organised following the structure suggested by the tool `stack`. 
 
+- executables are in the app directory
+- the main source code in src
+- the code for testing in test
+- several examples (also used as test cases and for bug reporting) are in the examples directory
 
+The directory test follows the app and src directories. For instance, test code for app/Parser can be found in test/app/Parser.
 
-## The MaDL Parser
+### The MaDL Parser
+
+This section gives the file dependencies for the Parser module. 
 
 Executable: src/tools/Parser/parser-main.sh
 
